@@ -164,6 +164,12 @@ No affiliate data     Zero commission links, zero sponsored entries
 
 ---
 
+## Related open datasets
+
+- [SaaS Facts](https://saasfacts.org/data/) - Related open comparison dataset with vendor quotes for pricing and compliance fields (CC BY 4.0).
+
+---
+
 ## License
 
 Data licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
